@@ -8,7 +8,8 @@
     "README.md"
   ],
   "bin": {
-    "wantprompt-mcp": "bin/wantprompt-mcp.js"
+    "wantprompt-mcp": "bin/wantprompt-mcp.js",
+    "wantprompt": "bin/wantprompt-cli.js"
   },
   "engines": {
     "node": ">=18"
@@ -16,10 +17,23 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "mcp-server",
     "prompts",
-    "ai"
+    "prompt-library",
+    "prompt-engineering",
+    "system-prompt",
+    "prompt-linter",
+    "prompt-injection",
+    "ai-agents",
+    "claude",
+    "cursor",
+    "chatgpt",
+    "llm",
+    "ai-tools",
+    "skill-md",
+    "no-signup"
   ],
-  "homepage": "https://wantprompt.com/agents.html",
+  "homepage": "https://wantprompt.com/dev.html",
   "repository": {
     "type": "git",
     "url": "https://github.com/jarrenmopar-star/wantprompt-mcp"
