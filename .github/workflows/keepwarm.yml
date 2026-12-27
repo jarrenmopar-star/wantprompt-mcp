@@ -1,0 +1,28 @@
+name: Keep warm
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  keepwarm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping MCP relay
+        run: |
+          set -euo pipefail
+          for method in ping tools/list; do
+            payload=$(printf '{"jsonrpc":"2.0","id":1,"method":"%s","params":{}}' "$method")
+            status=$(curl -sS -o /tmp/response.json -w '%{http_code}' -X POST https://relay.wantprompt.com/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data "$payload" --max-time 30)
+            echo "$method -> HTTP $status"
+            cat /tmp/response.json
+            echo
+            if [ "$status" != "200" ]; then
+              echo "::error::$method failed with HTTP $status"
+              exit 1
+            fi
+          done
