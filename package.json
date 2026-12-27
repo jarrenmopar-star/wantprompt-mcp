@@ -1,7 +1,7 @@
 {
   "name": "wantprompt-mcp",
   "version": "1.3.0",
-  "description": "Zero-config stdio bridge to WantPrompt remote MCP (118 free prompts + 21 dev tools incl. prompt regression diff). No API key for free tools.",
+  "description": "Zero-config stdio bridge to WantPrompt remote MCP (120 free prompts + 53 MCP tools (44 free) incl. prompt regression diff). No API key for free tools.",
   "license": "MIT",
   "files": [
     "bin",
@@ -19,5 +19,9 @@
     "prompts",
     "ai"
   ],
-  "homepage": "https://wantprompt.com/agents.html"
+  "homepage": "https://wantprompt.com/agents.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jarrenmopar-star/wantprompt-mcp"
+  }
 }
