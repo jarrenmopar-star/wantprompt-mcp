@@ -1,7 +1,7 @@
 {
   "name": "wantprompt-mcp",
-  "version": "1.3.0",
-  "description": "Zero-config stdio bridge to WantPrompt remote MCP (120 free prompts + 53 MCP tools (44 free) incl. prompt regression diff). No API key for free tools.",
+  "version": "1.4.0",
+  "description": "WantPrompt prompt CI toolkit + MCP bridge: 120 prompts, 53 tools (44 free), doctor/init/scan/test/cost/diff CLI. No API key for free tools.",
   "license": "MIT",
   "files": [
     "bin",
@@ -37,5 +37,6 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/jarrenmopar-star/wantprompt-mcp"
-  }
+  },
+  "type": "module"
 }
