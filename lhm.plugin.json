@@ -1,0 +1,15 @@
+{
+  "identifier": "jarrenmopar-star-wantprompt-mcp",
+  "name": "WantPrompt MCP",
+  "version": "1.4.1",
+  "description": "120 tested prompts + 56 MCP tools (47 free, no key): prompt search, deterministic 0-100 system-prompt lint with patched prompt, injection scan, secret redaction, token-budgeted context assembly, SKILL.md export, CI gate. Remote streamable-HTTP or npx stdio bridge.",
+  "homepage": "https://wantprompt.com",
+  "cloudEndpoint": "https://relay.wantprompt.com/mcp",
+  "tags": [
+    "prompts",
+    "prompt-engineering",
+    "prompt-linter",
+    "mcp",
+    "ai-agents"
+  ]
+}
