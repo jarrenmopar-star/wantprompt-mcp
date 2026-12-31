@@ -1,0 +1,12 @@
+{
+  "name": "wantprompt-mcp",
+  "version": "1.4.1",
+  "description": "WantPrompt MCP: 120 prompts + 56 tools (47 free, no key): search, 0-100 prompt lint, injection scan, secret redaction, token-budgeted context assembly, SKILL.md export, CI gate.",
+  "mcpServers": {
+    "wantprompt": {
+      "httpUrl": "https://relay.wantprompt.com/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
