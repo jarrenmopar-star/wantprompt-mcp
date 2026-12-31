@@ -1,7 +1,7 @@
 {
   "name": "wantprompt-mcp",
-  "version": "1.4.0",
-  "description": "WantPrompt prompt CI toolkit + MCP bridge: 120 prompts, 53 tools (44 free), doctor/init/scan/test/cost/diff CLI. No API key for free tools.",
+  "version": "1.4.1",
+  "description": "WantPrompt prompt CI toolkit + MCP bridge: 120 prompts, 56 tools (47 free), doctor/init/scan/test/cost/diff CLI. No API key for free tools.",
   "license": "MIT",
   "files": [
     "bin",
